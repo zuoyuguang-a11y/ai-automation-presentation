@@ -1,0 +1,10 @@
+{
+  "name": "ai-automation-presentation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-free static presentation player for Cloudflare Pages.",
+  "scripts": {
+    "dev": "npx serve .",
+    "deploy": "npx wrangler pages deploy . --project-name ai-automation-presentation"
+  }
+}
